@@ -1,19 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=195&color=0:111827,50:1d4ed8,100:60a5fa&text=Student%20%26%20Hostel%20Management&fontColor=ffffff&fontSize=40&fontAlignY=40&desc=Employee%20Leave%20Workflow%20Application&descAlignY=64&descSize=15" width="100%" alt="Student and Hostel Management banner"/>
+# Student & Hostel Management
 
-![Project](https://img.shields.io/badge/Project-Student%20Management-2563eb?style=for-the-badge)
-![Stack](https://img.shields.io/badge/Stack-Java%20Servlets%20%2B%20JSP-334155?style=for-the-badge)
+<p><em>A Java Servlet and JSP application for student records, hostel administration, complaints, and feedback workflows.</em></p>
 
-[Repository](https://github.com/Chakaliprakash/Leave-Management-System) · [Issues](https://github.com/Chakaliprakash/Leave-Management-System/issues)
+[Repository](https://github.com/Chakaliprakash/Leave-Management-System) · [Issues](https://github.com/Chakaliprakash/Leave-Management-System/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
+
+<sub>Prakash Chakali · Project documentation</sub>
 
 </div>
 
 ---
-
-# Student and Hostel Management System
-
-A legacy Java web application for student registration, login, hostel-related records, and administration workflows.
 
 ## Features
 
@@ -43,3 +40,4 @@ No automated setup or test command is currently documented in the repository.
 ## Author
 
 [Prakash Chakali](https://github.com/Chakaliprakash)
+
